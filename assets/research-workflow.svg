@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ganache Echo Dot research workflow</title>
+  <desc id="desc">A five-stage workflow from device identification through offline firmware analysis, boot-chain review, read-only service checks, and a separated evidence summary.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#17243a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#42d3bc"/>
+      <stop offset="1" stop-color="#68a8ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <text x="52" y="54" fill="#f6f8fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">Research workflow</text>
+  <text x="52" y="82" fill="#a9b7ca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Offline analysis and bounded owner-authorized checks</text>
+  <g stroke="url(#accent)" stroke-width="3" fill="none" opacity=".85">
+    <path d="M248 191h32"/><path d="M463 191h32"/><path d="M678 191h32"/><path d="M893 191h32"/>
+  </g>
+  <g fill="#68a8ff">
+    <path d="M274 184l9 7-9 7z"/><path d="M489 184l9 7-9 7z"/><path d="M704 184l9 7-9 7z"/><path d="M919 184l9 7-9 7z"/>
+  </g>
+  <g filter="url(#shadow)" font-family="Inter,Segoe UI,Arial,sans-serif">
+    <g transform="translate(48 120)">
+      <rect width="200" height="142" rx="16" fill="#1d2b40" stroke="#30445d"/>
+      <rect width="200" height="5" rx="3" fill="#42d3bc"/>
+      <circle cx="28" cy="34" r="15" fill="#214d50"/><text x="28" y="39" text-anchor="middle" fill="#a2f5df" font-size="14" font-weight="700">1</text>
+      <text x="20" y="76" fill="#f6f8fb" font-size="16" font-weight="700">Identify</text>
+      <text x="20" y="101" fill="#afbdd0" font-size="12">Model and release</text>
+      <text x="20" y="119" fill="#afbdd0" font-size="12">metadata</text>
+    </g>
+    <g transform="translate(263 120)">
+      <rect width="200" height="142" rx="16" fill="#1d2b40" stroke="#30445d"/>
+      <rect width="200" height="5" rx="3" fill="#4cc9cf"/>
+      <circle cx="28" cy="34" r="15" fill="#214d50"/><text x="28" y="39" text-anchor="middle" fill="#a2f5df" font-size="14" font-weight="700">2</text>
+      <text x="20" y="76" fill="#f6f8fb" font-size="16" font-weight="700">Inspect OTA</text>
+      <text x="20" y="101" fill="#afbdd0" font-size="12">FIT metadata, hashes</text>
+      <text x="20" y="119" fill="#afbdd0" font-size="12">and signature inputs</text>
+    </g>
+    <g transform="translate(478 120)">
+      <rect width="200" height="142" rx="16" fill="#1d2b40" stroke="#30445d"/>
+      <rect width="200" height="5" rx="3" fill="#55b5e8"/>
+      <circle cx="28" cy="34" r="15" fill="#233d5b"/><text x="28" y="39" text-anchor="middle" fill="#b9dcff" font-size="14" font-weight="700">3</text>
+      <text x="20" y="76" fill="#f6f8fb" font-size="16" font-weight="700">Review boot chain</text>
+      <text x="20" y="101" fill="#afbdd0" font-size="12">Ghidra, REA, U-Boot</text>
+      <text x="20" y="119" fill="#afbdd0" font-size="12">and FIT verification</text>
+    </g>
+    <g transform="translate(693 120)">
+      <rect width="200" height="142" rx="16" fill="#1d2b40" stroke="#30445d"/>
+      <rect width="200" height="5" rx="3" fill="#649ef2"/>
+      <circle cx="28" cy="34" r="15" fill="#233d5b"/><text x="28" y="39" text-anchor="middle" fill="#b9dcff" font-size="14" font-weight="700">4</text>
+      <text x="20" y="76" fill="#f6f8fb" font-size="16" font-weight="700">Check services</text>
+      <text x="20" y="101" fill="#afbdd0" font-size="12">Read-only LAN and</text>
+      <text x="20" y="119" fill="#afbdd0" font-size="12">setup-mode requests</text>
+    </g>
+    <g transform="translate(908 120)">
+      <rect width="244" height="142" rx="16" fill="#1d2b40" stroke="#30445d"/>
+      <rect width="244" height="5" rx="3" fill="#8d9dff"/>
+      <circle cx="28" cy="34" r="15" fill="#30365e"/><text x="28" y="39" text-anchor="middle" fill="#d1d5ff" font-size="14" font-weight="700">5</text>
+      <text x="20" y="76" fill="#f6f8fb" font-size="16" font-weight="700">Separate evidence</text>
+      <text x="20" y="101" fill="#afbdd0" font-size="12">Static, QEMU, and</text>
+      <text x="20" y="119" fill="#afbdd0" font-size="12">physical-device results</text>
+    </g>
+  </g>
+  <text x="52" y="316" fill="#a9b7ca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13">Outcome: meaningful offline research; no verified jailbreak or custom-firmware boot.</text>
+</svg>

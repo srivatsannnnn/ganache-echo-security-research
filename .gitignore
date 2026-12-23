@@ -1,0 +1,26 @@
+# Local Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Proprietary or device-specific analysis artifacts
+*.img
+*.bin
+*.elf
+*.fit
+*.dtb
+*.raw
+*.pcap
+*.pcapng
+captures/
+firmware/
+artifacts/
+keys/
+*.pem
+*.key
+
+# Local editor and OS files
+.DS_Store
+.idea/
+.vscode/
